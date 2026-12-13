@@ -123,6 +123,14 @@ function createEnvironment(settingsRaw = null) {
   }
 }
 
+test('injects the nested sessionStatus service it reads', () => {
+  const env = createEnvironment()
+  assert.ok(env.module.inject.includes('uiSession'))
+  assert.ok(env.module.inject.includes('uiSession.sessionStatus'),
+    'Harness 0.3 rejects ctx.uiSession.sessionStatus without this inject entry')
+  assert.ok(env.module.inject.includes('sessions'))
+})
+
 function createContext(environment) {
   const rows = {
     s1: { sessionId: 's1', title: 'Weekly report', origin: 'user', retainedBy: { mainView: 1 } },

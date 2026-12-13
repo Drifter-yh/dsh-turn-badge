@@ -5,7 +5,7 @@
 [![CI](https://github.com/Drifter-yh/dsh-turn-badge/actions/workflows/ci.yml/badge.svg)](https://github.com/Drifter-yh/dsh-turn-badge/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/dsh-turn-badge)](https://www.npmjs.com/package/dsh-turn-badge)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![dsh](https://img.shields.io/badge/dsh-0.2.2--rc.1-4D6BFE)](https://github.com/deepseek-ai/deepseek-harness)
+[![dsh](https://img.shields.io/badge/dsh-0.3.0--rc.1-4D6BFE)](https://github.com/deepseek-ai/deepseek-harness)
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that treats a
 finished turn the way Codex does: **a native notification, an app-icon badge and a title dot**,
@@ -35,7 +35,7 @@ sessions by default, and counts distinct sessions rather than turns.
 
 ## Install
 
-The package is published on npm as `dsh-turn-badge@0.1.0`; the same code is also
+The package is published on npm as `dsh-turn-badge@0.2.0`; the same code is also
 installable straight from GitHub.
 
 ```bash
@@ -140,7 +140,9 @@ See [SECURITY.md](SECURITY.md) for the full threat model.
 
 ## Compatibility
 
-- Harness `>=0.2.2-rc.1 <0.2.3-0`; verified on `0.2.2-rc.1` with the desktop profile.
+- Harness `^0.3.0-rc.1`; verified on `0.3.0-rc.1` with the desktop profile.
+- The client half injects `uiSession.sessionStatus` (a nested Cordis service) as well as
+  `uiSession` and `sessions`; Harness 0.3 rejects the property read without it.
 - `web` and `desktop` profiles.
 - Requires the `uiSession` and `sessions` client services (part of the standard web app).
 

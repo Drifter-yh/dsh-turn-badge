@@ -5,7 +5,7 @@
 [![CI](https://github.com/Drifter-yh/dsh-turn-badge/actions/workflows/ci.yml/badge.svg)](https://github.com/Drifter-yh/dsh-turn-badge/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/dsh-turn-badge)](https://www.npmjs.com/package/dsh-turn-badge)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![dsh](https://img.shields.io/badge/dsh-0.2.2--rc.1-4D6BFE)](https://github.com/deepseek-ai/deepseek-harness)
+[![dsh](https://img.shields.io/badge/dsh-0.3.0--rc.1-4D6BFE)](https://github.com/deepseek-ai/deepseek-harness)
 
 一个 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 插件：像 Codex 一样，
 **一轮对话跑完后在系统层面提醒你** —— 系统通知、应用图标角标、标题红点，回到窗口自动清空。
@@ -31,7 +31,7 @@ Harness 经常跑长任务。你切到别的窗口以后，任务完成只是侧
 
 ## 安装
 
-包已经发布到 npm（`dsh-turn-badge@0.1.0`），也可以直接从 GitHub 安装。
+包已经发布到 npm（`dsh-turn-badge@0.2.0`），也可以直接从 GitHub 安装。
 
 ```bash
 # 从 npm 安装
@@ -132,7 +132,8 @@ DSH 客户端（浏览器）                        操作系统
 
 ## 兼容性
 
-- Harness `>=0.2.2-rc.1 <0.2.3-0`；已在 `0.2.2-rc.1` 的 desktop profile 上验证。
+- Harness `^0.3.0-rc.1`；已在 `0.3.0-rc.1` 的 desktop profile 上验证。
+- 客户端半侧同时注入 `uiSession.sessionStatus`（嵌套 Cordis 服务）；0.3 不注入它会直接拒绝读取该属性。
 - 支持 `web` 与 `desktop` 两种 profile。
 - 依赖标准 Web 客户端里的 `uiSession`、`sessions` 服务。
 

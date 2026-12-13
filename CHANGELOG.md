@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-13
+
+### Changed
+
+- Target Harness `^0.3.0-rc.1`. 0.2.x is no longer supported: the client half now
+  relies on the 0.3 nested-service injection rules.
+- Inject `uiSession.sessionStatus` alongside `uiSession` and `sessions`. Harness 0.3
+  rejects reading `ctx.uiSession.sessionStatus` from a fiber that only injected
+  `uiSession`, which made the plugin a silent no-op.
+
+[0.2.0]: https://github.com/Drifter-yh/dsh-turn-badge/releases/tag/v0.2.0
+
 ## [0.1.0] - 2026-11-07
 
 ### Added

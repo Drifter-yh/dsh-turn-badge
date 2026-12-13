@@ -397,7 +397,10 @@ window.__ModuleLoader__.load({
 
     return {
       name: 'dsh-turn-badge',
-      inject: ['uiSession', 'sessions'],
+      // `uiSession.sessionStatus` is a Cordis sub-service: reading it without
+      // this entry makes Cordis reject the property read (DSH 0.3 nested
+      // service injection).
+      inject: ['uiSession', 'uiSession.sessionStatus', 'sessions'],
       apply,
     }
   },

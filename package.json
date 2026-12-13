@@ -1,6 +1,6 @@
 {
   "name": "dsh-turn-badge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "System-level turn-finished alerts for DeepSeek Harness: native notification, app-icon badge and title dot on Windows and macOS.",
   "author": "Drifter-yh",
   "license": "MIT",
@@ -53,7 +53,7 @@
     "pack:check": "npm pack --dry-run"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+    "dsh": "^0.3.0-rc.1"
   },
   "dsh": {
     "manifestVersion": 1,
@@ -65,7 +65,7 @@
       "immediately": true
     },
     "compatibility": {
-      "dsh": ">=0.2.2-rc.1 <0.2.3-0",
+      "dsh": "^0.3.0-rc.1",
       "profiles": [
         "web",
         "desktop"
